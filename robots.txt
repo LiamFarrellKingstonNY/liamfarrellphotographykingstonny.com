@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://liamfarrellphotographykingstonny.com/sitemap.xml

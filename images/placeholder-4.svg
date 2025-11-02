@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Engagements Photography Placeholder">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10141b"/>
+      <stop offset="1" stop-color="#171c24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <rect x="60" y="60" width="1080" height="680" rx="18" fill="none" stroke="#2a3340" stroke-width="6"/>
+  <circle cx="980" cy="190" r="110" fill="none" stroke="#263244" stroke-width="6"/>
+  <path d="M120 610 L440 410 L680 580 L920 320" fill="none" stroke="#2a3340" stroke-width="6"/>
+  <text x="60" y="744" fill="#a7b0ba" font-family="Segoe UI, Roboto, Arial" font-size="42">Engagements Photography Placeholder</text>
+</svg>
